@@ -1,0 +1,107 @@
+
+{
+    "candidate": {
+        "education": {
+            "degree": "Bachelor of Computer Science",
+            "specialization": "Cybersecurity",
+            "university": "Multimedia University"
+        },
+        "location": "Klang Valley, Malaysia",
+        "experience_level": "Fresh Graduate / Entry Level"
+    },
+
+    "preferred_positions": [
+        "AI Engineer",
+        "Data Engineer",
+        "QA / Software Tester",
+        "Cybersecurity",
+        "AI-Assisted Full-Stack Developer"
+    ],
+
+    "technical_skills": {
+        "Programming": [
+            "Python",
+            "Java",
+            "SQL",
+            "HTML",
+            "CSS"
+        ],
+        "Databases": [
+            "SQLite",
+            "IBM DB2"
+        ],
+        "Networking": [
+            "TCP/IP",
+            "DNS",
+            "HTTP",
+            "Routing"
+        ],
+        "Security": [
+            "IDS/IPS",
+            "DDoS Detection",
+            "Network Monitoring",
+            "Traffic Analysis"
+        ],
+        "ML & Data Analysis": [
+            "XGBoost",
+            "Scikit-learn",
+            "Pandas",
+            "NumPy",
+            "Data Preprocessing"
+        ],
+        "Cloud & Tools": [
+            "Cisco Packet Tracer",
+            "VS Code",
+            "Jupyter Notebook",
+            "AWS Cloud",
+            "Docker"
+        ],
+        "AI Frameworks & Tools": [
+            "Ollama",
+            "AnimateDiff",
+            "OpenVINO"
+        ]
+    },
+
+    "project_experience": [
+        {
+            "name": "AI Application Development",
+            "skills": [
+                "Python",
+                "FastAPI",
+                "React.js",
+                "Ollama",
+                "OpenVINO",
+                "LLM Integration"
+            ]
+        },
+        {
+            "name": "Intrusion Detection System",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "XGBoost",
+                "Network Monitoring",
+                "Flask",
+                "SQLite"
+            ]
+        },
+        {
+            "name": "Automated File Organizer",
+            "skills": [
+                "Python",
+                "File Handling",
+                "Automation",
+                "Logging"
+            ]
+        }
+    ],
+
+    "preferences": {
+        "location": "Klang Valley",
+        "experience": "Entry Level",
+        "employment_type": [
+            "Full Time"
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+Job Title: Junior Data / AI Engineer
+
+Company: TechNova Solutions Sdn Bhd
+
+Location: Kuala Lumpur, Malaysia
+
+Employment Type: Full Time
+
+Job Responsibilities:
+- Develop and maintain Python-based applications.
+- Perform data preprocessing and data analysis using Pandas and NumPy.
+- Develop and implement machine learning models using Scikit-learn and XGBoost.
+- Work with SQL databases to retrieve, manage, and analyse data.
+- Integrate AI tools and technologies into software applications.
+- Build and maintain backend services and application workflows.
+- Test, debug, and improve application performance.
+
+Requirements:
+- Bachelor's degree in Computer Science, Information Technology, or a related field.
+- Knowledge of Python and Java programming.
+- Familiarity with SQL and relational databases such as SQLite or IBM DB2.
+- Understanding of machine learning and data preprocessing concepts.
+- Knowledge of networking fundamentals, including TCP/IP, DNS, and HTTP.
+- Familiarity with AI frameworks and tools such as Ollama and OpenVINO.
+- Fresh graduates are encouraged to apply.
+
+Preferred Skills:
+- Experience with XGBoost or Scikit-learn.
+- Knowledge of Pandas and NumPy.
+- Familiarity with Docker and AWS Cloud.
+- Understanding of network security and traffic analysis.
+- Experience with AI application development.
